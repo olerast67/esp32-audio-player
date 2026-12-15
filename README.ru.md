@@ -6,7 +6,7 @@
 [![Component Registry](https://components.espressif.com/components/olerast67/esp32-audio-player/badge.svg)](https://components.espressif.com/components/olerast67/esp32-audio-player)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 
-[English](README.md) · [Справочник API](https://olerast67.github.io/esp32-audio-player/) · [История изменений](CHANGELOG.md)
+[English](README.md), [Справочник API](https://olerast67.github.io/esp32-audio-player/), [История изменений](CHANGELOG.md)
 
 ![Сборка движка для компьютера играет две половины синуса как альбом и повторяет исходный файл сэмпл в сэмпл](docs/demo.gif)
 

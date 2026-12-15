@@ -6,7 +6,7 @@ Audio player engine for the ESP32 in one library: FLAC, MP3, Ogg Vorbis, WAV, AI
 [![Component Registry](https://components.espressif.com/components/olerast67/esp32-audio-player/badge.svg)](https://components.espressif.com/components/olerast67/esp32-audio-player)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 
-[Русская версия](README.ru.md) · [API reference](https://olerast67.github.io/esp32-audio-player/) · [Changelog](CHANGELOG.md)
+[Русская версия](README.ru.md), [API reference](https://olerast67.github.io/esp32-audio-player/), [Changelog](CHANGELOG.md)
 
 ![The host build of the engine plays two halves of a sine as one album and reproduces the uncut file sample for sample](docs/demo.gif)
 
